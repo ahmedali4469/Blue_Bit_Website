@@ -1,0 +1,43 @@
+import { Project } from "../types/content";
+const projects: Project[] = [
+  {
+    id: "p1",
+    title: "Tech Website Solution",
+    thumbnail: "/src/assets/images/p-1.jpg",
+    heroImage: "/src/assets/images/p-1.jpg",
+    client: "Acme Corp",
+    location: "New York",
+    duration: "3 months",
+    technologies: ["React", "TypeScript"],
+    overview: "Corporate site focused on conversions.",
+    features: ["Responsive layouts", "SEO"],
+    relatedIds: ["p2"],
+  },
+  {
+    id: "p2",
+    title: "Ecommerce Platform",
+    thumbnail: "/src/assets/images/p-2.jpg",
+    heroImage: "/src/assets/images/p-2.jpg",
+    client: "Retailify",
+    location: "Remote",
+    duration: "6 months",
+    technologies: ["React", "Node"],
+    overview: "Scalable ecommerce with payment gateway.",
+    features: ["Catalog", "Checkout"],
+    relatedIds: ["p1"],
+  },
+  {
+    id: "p3",
+    title: "HR Management App",
+    thumbnail: "/src/assets/images/p-3.jpg",
+    heroImage: "/src/assets/images/p-3.jpg",
+    client: "PeopleOps",
+    location: "London",
+    duration: "4 months",
+    technologies: ["Vue", "Laravel"],
+    overview: "Internal HR tooling.",
+    features: ["Employee directory"],
+    relatedIds: ["p1"],
+  },
+];
+export default projects;
